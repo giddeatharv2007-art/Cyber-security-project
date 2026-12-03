@@ -1,0 +1,4 @@
+dataset_size,mode,execution_time_seconds,alert_count,row_count,speedup_vs_sequential
+15826273,Sequential,11.3701,8273,247305,1.0
+15826273,Threading,11.2867,8273,247305,1.0074
+15826273,Multiprocessing,11.3107,8273,247305,1.0053

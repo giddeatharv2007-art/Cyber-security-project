@@ -1,0 +1,16 @@
+timestamp,source_ip,method,url,status_code,username,login_status
+2026-12-01 10:00:00,10.20.2.17,PUT,/search?q=laptop,200,alice,N/A
+2026-12-01 10:00:00,,PUT,/static/logo.png,301,alice,N/A
+,10.20.1.29,GET,/products,200,bob,N/A
+2026-12-01 10:00:10,1.2.3.4.5,GET,/static/logo.png,404,carol,N/A
+2026-12-01 10:00:20,10.0.0,DELETE,/index.html,200,alice,N/A
+2026-12-01 10:00:30,192.168.1,GET,/api/orders,200,service,N/A
+2026-12-01 10:00:40,999.999.1.1,GET,/,500,root,N/A
+2026-12-01 10:00:50,1.2.3.4.5,DELETE,/search?q=laptop,404,eve,N/A
+2026-12-01 10:01:00,192.168.1,DELETE,/static/app.css,500,root,N/A
+2026-12-01 10:01:10,1.2.3.4.5,PUT,/index.html,200,dave,N/A
+2026-12-01 10:01:20,192.168.1,GET,/search?q=laptop,404,eve,N/A
+2026-12-01 10:01:30,10.20.1.30,GET,,404,service,N/A
+not-a-date,10.20.2.32,DELETE,/products?id=5,200,alice,N/A
+2026-12-01 10:01:50,999.999.1.1,POST,/api/users/me,500,service,N/A
+2026-12-01 10:02:00,1.2.3.4.5,GET,/login,200,service,N/A

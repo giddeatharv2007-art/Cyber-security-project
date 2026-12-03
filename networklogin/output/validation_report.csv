@@ -1,0 +1,15 @@
+record_type,reason,line,source_file,timestamp,source_ip,method,url,status_code,username,login_status
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),5,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:00:10,1.2.3.4.5,GET,/static/logo.png,404,carol,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),6,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:00:20,10.0.0,DELETE,/index.html,200,alice,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),7,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:00:30,192.168.1,GET,/api/orders,200,service,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),8,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:00:40,999.999.1.1,GET,/,500,root,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),9,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:00:50,1.2.3.4.5,DELETE,/search?q=laptop,404,eve,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),10,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:01:00,192.168.1,DELETE,/static/app.css,500,root,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),11,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:01:10,1.2.3.4.5,PUT,/index.html,200,dave,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),12,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:01:20,192.168.1,GET,/search?q=laptop,404,eve,N/A
+invalid,invalid timestamp format (expected 'YYYY-MM-DD HH:MM:SS'),14,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,not-a-date,10.20.2.32,DELETE,/products?id=5,200,alice,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),15,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:01:50,999.999.1.1,POST,/api/users/me,500,service,N/A
+invalid,invalid source_ip (not a valid IPv4/IPv6 address),16,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:02:00,1.2.3.4.5,GET,/login,200,service,N/A
+incomplete,missing required field 'source_ip',3,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:00:00,,PUT,/static/logo.png,301,alice,N/A
+incomplete,missing required field 'timestamp',4,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,,10.20.1.29,GET,/products,200,bob,N/A
+incomplete,missing required field 'url',13,D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv,2026-12-01 10:01:30,10.20.1.30,GET,,404,service,N/A

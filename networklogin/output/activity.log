@@ -1,0 +1,338 @@
+2026-12-03 09:48:01 | INFO     | src.reporter | Logging initialised (file: D:\cyber_2_project\networklogin\output\activity.log)
+2026-12-03 09:48:01 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 09:48:01 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 09:48:01 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.084s
+2026-12-03 09:48:11 | INFO     | src.detectors | URLPatternDetector: scanned 198008 records, produced 8651 alerts
+2026-12-03 09:48:11 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 8 alerts
+2026-12-03 09:48:11 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 198008 valid, 8659 alerts in 10.059s
+2026-12-03 09:48:22 | INFO     | src.detectors | URLPatternDetector: scanned 49501 records, produced 2166 alerts
+2026-12-03 09:48:22 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 2 alerts
+2026-12-03 09:48:22 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49501 valid, 2168 alerts in 2.477s
+2026-12-03 09:48:24 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 09:48:24 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 09:48:24 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.027s
+2026-12-03 09:48:24 | INFO     | src.detectors | URLPatternDetector: scanned 11 records, produced 0 alerts
+2026-12-03 09:48:24 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 0 alerts
+2026-12-03 09:48:24 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 11 valid, 0 alerts in 0.023s
+2026-12-03 09:48:24 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 09:48:24 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 09:48:24 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.051s
+2026-12-03 09:48:35 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 09:48:36 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 09:48:36 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 09:48:36 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 09:48:36 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.084s
+2026-12-03 09:48:36 | INFO     | src.detectors | URLPatternDetector: scanned 11 records, produced 0 alerts
+2026-12-03 09:48:36 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 09:48:36 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 09:48:36 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 0 alerts
+2026-12-03 09:48:36 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.283s
+2026-12-03 09:48:36 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 09:48:36 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 11 valid, 0 alerts in 0.245s
+2026-12-03 09:48:36 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.265s
+2026-12-03 09:48:41 | INFO     | src.detectors | URLPatternDetector: scanned 49501 records, produced 2166 alerts
+2026-12-03 09:48:41 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 2 alerts
+2026-12-03 09:48:41 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49501 valid, 2168 alerts in 5.014s
+2026-12-03 09:48:48 | INFO     | src.detectors | URLPatternDetector: scanned 198008 records, produced 8651 alerts
+2026-12-03 09:48:48 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 8 alerts
+2026-12-03 09:48:48 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 198008 valid, 8659 alerts in 12.538s
+2026-12-03 09:48:59 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 09:49:00 | ERROR    | src.processor | Process worker failed for 'D:\cyber_2_project\networklogin\data\network_logs_1k.csv': A process in the process pool was terminated abruptly while the future was running or pending.
+2026-12-03 09:49:00 | ERROR    | src.processor | Process worker failed for 'D:\cyber_2_project\networklogin\data\network_logs_200k.csv': A process in the process pool was terminated abruptly while the future was running or pending.
+2026-12-03 09:49:00 | ERROR    | src.processor | Process worker failed for 'D:\cyber_2_project\networklogin\data\network_logs_50k.csv': A process in the process pool was terminated abruptly while the future was running or pending.
+2026-12-03 09:49:00 | ERROR    | src.processor | Process worker failed for 'D:\cyber_2_project\networklogin\data\sample_attack_logs.csv': A process in the process pool was terminated abruptly while the future was running or pending.
+2026-12-03 09:49:00 | ERROR    | src.processor | Process worker failed for 'D:\cyber_2_project\networklogin\data\sample_malformed_logs.csv': A process in the process pool was terminated abruptly while the future was running or pending.
+2026-12-03 09:49:00 | ERROR    | src.processor | Process worker failed for 'D:\cyber_2_project\networklogin\data\sample_normal_logs.csv': A process in the process pool was terminated abruptly while the future was running or pending.
+2026-12-03 09:49:11 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 09:50:02 | INFO     | src.reporter | Logging initialised (file: D:\cyber_2_project\networklogin\output\activity.log)
+2026-12-03 09:50:02 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 09:50:02 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 09:50:02 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.057s
+2026-12-03 09:50:02 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 09:50:02 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 09:50:02 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.005s
+2026-12-03 09:50:02 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 09:50:02 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 09:50:02 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.034s
+2026-12-03 09:50:02 | INFO     | src.scoring | Login stats computed: {'total_attempts': 1574, 'successful_attempts': 441, 'failed_attempts': 356, 'failure_rate_pct': 22.62, 'mean_attempts_per_ip': 4.484330484330484, 'std_attempts_per_ip': 3.226344467942448, 'unique_source_ips': 351, 'suspicious_source_ips': 194}
+2026-12-03 09:50:02 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 09:50:02 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 09:50:02 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 09:50:02 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.072s
+2026-12-03 09:50:02 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 09:50:02 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 09:50:02 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.084s
+2026-12-03 09:50:02 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 09:50:02 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.063s
+2026-12-03 09:50:02 | INFO     | src.scoring | Login stats computed: {'total_attempts': 1574, 'successful_attempts': 441, 'failed_attempts': 356, 'failure_rate_pct': 22.62, 'mean_attempts_per_ip': 4.484330484330484, 'std_attempts_per_ip': 3.226344467942448, 'unique_source_ips': 351, 'suspicious_source_ips': 194}
+2026-12-03 09:50:03 | INFO     | src.scoring | Login stats computed: {'total_attempts': 1574, 'successful_attempts': 441, 'failed_attempts': 356, 'failure_rate_pct': 22.62, 'mean_attempts_per_ip': 4.484330484330484, 'std_attempts_per_ip': 3.226344467942448, 'unique_source_ips': 351, 'suspicious_source_ips': 194}
+2026-12-03 09:50:24 | INFO     | src.reporter | Logging initialised (file: D:\cyber_2_project\networklogin\output\activity.log)
+2026-12-03 09:50:24 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 09:50:24 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 09:50:24 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.057s
+2026-12-03 09:50:34 | INFO     | src.detectors | URLPatternDetector: scanned 198008 records, produced 8651 alerts
+2026-12-03 09:50:34 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 8 alerts
+2026-12-03 09:50:34 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 198008 valid, 8659 alerts in 9.764s
+2026-12-03 09:50:44 | INFO     | src.detectors | URLPatternDetector: scanned 49501 records, produced 2166 alerts
+2026-12-03 09:50:44 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 2 alerts
+2026-12-03 09:50:44 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49501 valid, 2168 alerts in 2.345s
+2026-12-03 09:50:46 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 09:50:46 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 09:50:46 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.008s
+2026-12-03 09:50:46 | INFO     | src.detectors | URLPatternDetector: scanned 11 records, produced 0 alerts
+2026-12-03 09:50:46 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 0 alerts
+2026-12-03 09:50:46 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 11 valid, 0 alerts in 0.004s
+2026-12-03 09:50:47 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 09:50:47 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 09:50:47 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.024s
+2026-12-03 09:50:58 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 09:50:58 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 09:50:58 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 09:50:58 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 09:50:58 | INFO     | src.detectors | URLPatternDetector: scanned 11 records, produced 0 alerts
+2026-12-03 09:50:58 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 09:50:58 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.206s
+2026-12-03 09:50:58 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 09:50:58 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 0 alerts
+2026-12-03 09:50:58 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.191s
+2026-12-03 09:50:58 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 09:50:58 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 11 valid, 0 alerts in 0.266s
+2026-12-03 09:50:58 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.300s
+2026-12-03 09:51:03 | INFO     | src.detectors | URLPatternDetector: scanned 49501 records, produced 2166 alerts
+2026-12-03 09:51:03 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 2 alerts
+2026-12-03 09:51:03 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49501 valid, 2168 alerts in 4.817s
+2026-12-03 09:51:10 | INFO     | src.detectors | URLPatternDetector: scanned 198008 records, produced 8651 alerts
+2026-12-03 09:51:10 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 8 alerts
+2026-12-03 09:51:10 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 198008 valid, 8659 alerts in 12.037s
+2026-12-03 09:51:21 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 09:51:43 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 10:14:16 | INFO     | src.reporter | Logging initialised (file: D:\cyber_2_project\networklogin\output\activity.log)
+2026-12-03 10:14:16 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 10:14:16 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 10:14:16 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.074s
+2026-12-03 10:14:26 | INFO     | src.detectors | URLPatternDetector: scanned 198008 records, produced 8651 alerts
+2026-12-03 10:14:26 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 8 alerts
+2026-12-03 10:14:26 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 198008 valid, 8659 alerts in 9.173s
+2026-12-03 10:14:37 | INFO     | src.detectors | URLPatternDetector: scanned 49501 records, produced 2166 alerts
+2026-12-03 10:14:37 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 2 alerts
+2026-12-03 10:14:37 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49501 valid, 2168 alerts in 2.366s
+2026-12-03 10:14:39 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 10:14:39 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:14:39 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.009s
+2026-12-03 10:14:39 | INFO     | src.detectors | URLPatternDetector: scanned 11 records, produced 0 alerts
+2026-12-03 10:14:39 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 0 alerts
+2026-12-03 10:14:39 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 11 valid, 0 alerts in 0.016s
+2026-12-03 10:14:39 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 10:14:39 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 10:14:39 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.041s
+2026-12-03 10:14:51 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 10:14:51 | INFO     | src.detectors | URLPatternDetector: scanned 84 records, produced 48 alerts
+2026-12-03 10:14:51 | INFO     | src.detectors | URLPatternDetector: scanned 990 records, produced 45 alerts
+2026-12-03 10:14:51 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:14:51 | INFO     | src.detectors | URLPatternDetector: scanned 11 records, produced 0 alerts
+2026-12-03 10:14:51 | INFO     | src.detectors | BruteForceDetector: examined 131 IPs, produced 2 alerts
+2026-12-03 10:14:51 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 84 valid, 50 alerts in 0.162s
+2026-12-03 10:14:51 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 10:14:51 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 0 alerts
+2026-12-03 10:14:51 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 990 valid, 47 alerts in 0.267s
+2026-12-03 10:14:52 | INFO     | src.detectors | BruteForceDetector: examined 109 IPs, produced 0 alerts
+2026-12-03 10:14:52 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 11 valid, 0 alerts in 0.321s
+2026-12-03 10:14:52 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.334s
+2026-12-03 10:14:56 | INFO     | src.detectors | URLPatternDetector: scanned 49501 records, produced 2166 alerts
+2026-12-03 10:14:56 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 2 alerts
+2026-12-03 10:14:56 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49501 valid, 2168 alerts in 4.849s
+2026-12-03 10:15:06 | INFO     | src.detectors | URLPatternDetector: scanned 198008 records, produced 8651 alerts
+2026-12-03 10:15:06 | INFO     | src.detectors | BruteForceDetector: examined 350 IPs, produced 8 alerts
+2026-12-03 10:15:06 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 198008 valid, 8659 alerts in 15.081s
+2026-12-03 10:15:19 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 10:15:42 | INFO     | src.scoring | Login stats computed: {'total_attempts': 249094, 'successful_attempts': 79697, 'failed_attempts': 39772, 'failure_rate_pct': 15.97, 'mean_attempts_per_ip': 693.8551532033426, 'std_attempts_per_ip': 86.04971142055903, 'unique_source_ips': 359, 'suspicious_source_ips': 350}
+2026-12-03 10:32:50 | INFO     | src.reporter | Logging initialised (file: D:\cyber_2_project\networklogin\output\activity.log)
+2026-12-03 10:32:50 | INFO     | src.detectors | URLPatternDetector: scanned 1004 records, produced 33 alerts
+2026-12-03 10:32:50 | INFO     | src.detectors | BruteForceDetector: examined 78 IPs, produced 2 alerts
+2026-12-03 10:32:50 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 1004 valid, 35 alerts in 0.072s
+2026-12-03 10:32:58 | INFO     | src.detectors | URLPatternDetector: scanned 196547 records, produced 6526 alerts
+2026-12-03 10:32:59 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:32:59 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 196547 valid, 6528 alerts in 8.373s
+2026-12-03 10:33:01 | INFO     | src.detectors | URLPatternDetector: scanned 49175 records, produced 1654 alerts
+2026-12-03 10:33:01 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:33:01 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49175 valid, 1656 alerts in 2.257s
+2026-12-03 10:33:01 | INFO     | src.detectors | URLPatternDetector: scanned 78 records, produced 52 alerts
+2026-12-03 10:33:01 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:33:01 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 78 valid, 54 alerts in 0.020s
+2026-12-03 10:33:01 | INFO     | src.detectors | URLPatternDetector: scanned 0 records, produced 0 alerts
+2026-12-03 10:33:01 | INFO     | src.detectors | BruteForceDetector: examined 0 IPs, produced 0 alerts
+2026-12-03 10:33:01 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 0 valid, 0 alerts in 0.016s
+2026-12-03 10:33:01 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 10:33:01 | INFO     | src.detectors | BruteForceDetector: examined 54 IPs, produced 0 alerts
+2026-12-03 10:33:01 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.037s
+2026-12-03 10:33:01 | INFO     | src.scoring | Login stats computed: {'total_attempts': 247304, 'successful_attempts': 8417, 'failed_attempts': 25723, 'failure_rate_pct': 10.4, 'mean_attempts_per_ip': 1236.52, 'std_attempts_per_ip': 275.2441636075141, 'unique_source_ips': 200, 'suspicious_source_ips': 0}
+2026-12-03 10:33:02 | INFO     | src.processor | Analysis complete (Sequential): 247304 records, 8273 alerts in 10.778s
+2026-12-03 10:33:02 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (8273 alerts)
+2026-12-03 10:33:02 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (5358 records)
+2026-12-03 10:33:02 | INFO     | src.reporter | Analysis (Sequential) finished: 8273 alerts, 20 suspicious IPs
+2026-12-03 10:33:02 | INFO     | src.detectors | URLPatternDetector: scanned 1004 records, produced 33 alerts
+2026-12-03 10:33:02 | INFO     | src.detectors | URLPatternDetector: scanned 78 records, produced 52 alerts
+2026-12-03 10:33:02 | INFO     | src.detectors | BruteForceDetector: examined 78 IPs, produced 2 alerts
+2026-12-03 10:33:02 | INFO     | src.detectors | URLPatternDetector: scanned 0 records, produced 0 alerts
+2026-12-03 10:33:02 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:33:02 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 1004 valid, 35 alerts in 0.180s
+2026-12-03 10:33:02 | INFO     | src.detectors | BruteForceDetector: examined 0 IPs, produced 0 alerts
+2026-12-03 10:33:02 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 10:33:02 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 78 valid, 54 alerts in 0.214s
+2026-12-03 10:33:02 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 0 valid, 0 alerts in 0.233s
+2026-12-03 10:33:02 | INFO     | src.detectors | BruteForceDetector: examined 54 IPs, produced 0 alerts
+2026-12-03 10:33:02 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.312s
+2026-12-03 10:33:06 | INFO     | src.detectors | URLPatternDetector: scanned 49175 records, produced 1654 alerts
+2026-12-03 10:33:06 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:33:07 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49175 valid, 1656 alerts in 4.755s
+2026-12-03 10:33:14 | INFO     | src.detectors | URLPatternDetector: scanned 196547 records, produced 6526 alerts
+2026-12-03 10:33:14 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:33:14 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 196547 valid, 6528 alerts in 12.514s
+2026-12-03 10:33:15 | INFO     | src.scoring | Login stats computed: {'total_attempts': 247304, 'successful_attempts': 8417, 'failed_attempts': 25723, 'failure_rate_pct': 10.4, 'mean_attempts_per_ip': 1236.52, 'std_attempts_per_ip': 275.2441636075141, 'unique_source_ips': 200, 'suspicious_source_ips': 0}
+2026-12-03 10:33:15 | INFO     | src.processor | Analysis complete (Threading): 247304 records, 8273 alerts in 12.517s
+2026-12-03 10:33:27 | INFO     | src.scoring | Login stats computed: {'total_attempts': 247304, 'successful_attempts': 8417, 'failed_attempts': 25723, 'failure_rate_pct': 10.4, 'mean_attempts_per_ip': 1236.52, 'std_attempts_per_ip': 275.2441636075141, 'unique_source_ips': 200, 'suspicious_source_ips': 0}
+2026-12-03 10:33:27 | INFO     | src.processor | Analysis complete (Multiprocessing): 247304 records, 8273 alerts in 11.683s
+2026-12-03 10:33:27 | INFO     | src.reporter | Performance report generated: D:\cyber_2_project\networklogin\output\performance_report.csv (3 rows)
+2026-12-03 10:34:17 | INFO     | src.reporter | Logging initialised (file: D:\cyber_2_project\networklogin\output\activity.log)
+2026-12-03 10:34:17 | INFO     | src.detectors | URLPatternDetector: scanned 1004 records, produced 33 alerts
+2026-12-03 10:34:17 | INFO     | src.detectors | BruteForceDetector: examined 78 IPs, produced 2 alerts
+2026-12-03 10:34:17 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 1004 valid, 35 alerts in 0.068s
+2026-12-03 10:34:25 | INFO     | src.detectors | URLPatternDetector: scanned 196547 records, produced 6526 alerts
+2026-12-03 10:34:26 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:34:26 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 196547 valid, 6528 alerts in 9.044s
+2026-12-03 10:34:28 | INFO     | src.detectors | URLPatternDetector: scanned 49175 records, produced 1654 alerts
+2026-12-03 10:34:28 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:34:28 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49175 valid, 1656 alerts in 2.201s
+2026-12-03 10:34:28 | INFO     | src.detectors | URLPatternDetector: scanned 78 records, produced 52 alerts
+2026-12-03 10:34:28 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:34:28 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 78 valid, 54 alerts in 0.008s
+2026-12-03 10:34:28 | INFO     | src.detectors | URLPatternDetector: scanned 1 records, produced 0 alerts
+2026-12-03 10:34:28 | INFO     | src.detectors | BruteForceDetector: examined 0 IPs, produced 0 alerts
+2026-12-03 10:34:28 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 1 valid, 0 alerts in 0.013s
+2026-12-03 10:34:28 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 10:34:28 | INFO     | src.detectors | BruteForceDetector: examined 54 IPs, produced 0 alerts
+2026-12-03 10:34:28 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.035s
+2026-12-03 10:34:28 | INFO     | src.scoring | Login stats computed: {'total_attempts': 247305, 'successful_attempts': 8418, 'failed_attempts': 25723, 'failure_rate_pct': 10.4, 'mean_attempts_per_ip': 1236.525, 'std_attempts_per_ip': 275.24568911247275, 'unique_source_ips': 200, 'suspicious_source_ips': 0}
+2026-12-03 10:34:28 | INFO     | src.processor | Analysis complete (Sequential): 247305 records, 8273 alerts in 11.370s
+2026-12-03 10:34:28 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (8273 alerts)
+2026-12-03 10:34:29 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (5357 records)
+2026-12-03 10:34:29 | INFO     | src.reporter | Analysis (Sequential) finished: 8273 alerts, 20 suspicious IPs
+2026-12-03 10:34:29 | INFO     | src.detectors | URLPatternDetector: scanned 78 records, produced 52 alerts
+2026-12-03 10:34:29 | INFO     | src.detectors | URLPatternDetector: scanned 1004 records, produced 33 alerts
+2026-12-03 10:34:29 | INFO     | src.detectors | URLPatternDetector: scanned 1 records, produced 0 alerts
+2026-12-03 10:34:29 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:34:29 | INFO     | src.detectors | BruteForceDetector: examined 78 IPs, produced 2 alerts
+2026-12-03 10:34:29 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 10:34:29 | INFO     | src.detectors | BruteForceDetector: examined 0 IPs, produced 0 alerts
+2026-12-03 10:34:29 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 78 valid, 54 alerts in 0.203s
+2026-12-03 10:34:29 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 1004 valid, 35 alerts in 0.229s
+2026-12-03 10:34:29 | INFO     | src.detectors | BruteForceDetector: examined 54 IPs, produced 0 alerts
+2026-12-03 10:34:29 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 1 valid, 0 alerts in 0.248s
+2026-12-03 10:34:29 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.275s
+2026-12-03 10:34:33 | INFO     | src.detectors | URLPatternDetector: scanned 49175 records, produced 1654 alerts
+2026-12-03 10:34:33 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:34:33 | INFO     | src.processor | _process_single_file: 'network_logs_50k.csv' -> 49175 valid, 1656 alerts in 4.319s
+2026-12-03 10:34:40 | INFO     | src.detectors | URLPatternDetector: scanned 196547 records, produced 6526 alerts
+2026-12-03 10:34:40 | INFO     | src.detectors | BruteForceDetector: examined 182 IPs, produced 2 alerts
+2026-12-03 10:34:40 | INFO     | src.processor | _process_single_file: 'network_logs_200k.csv' -> 196547 valid, 6528 alerts in 11.284s
+2026-12-03 10:34:40 | INFO     | src.scoring | Login stats computed: {'total_attempts': 247305, 'successful_attempts': 8418, 'failed_attempts': 25723, 'failure_rate_pct': 10.4, 'mean_attempts_per_ip': 1236.525, 'std_attempts_per_ip': 275.24568911247275, 'unique_source_ips': 200, 'suspicious_source_ips': 0}
+2026-12-03 10:34:40 | INFO     | src.processor | Analysis complete (Threading): 247305 records, 8273 alerts in 11.287s
+2026-12-03 10:34:52 | INFO     | src.scoring | Login stats computed: {'total_attempts': 247305, 'successful_attempts': 8418, 'failed_attempts': 25723, 'failure_rate_pct': 10.4, 'mean_attempts_per_ip': 1236.525, 'std_attempts_per_ip': 275.24568911247275, 'unique_source_ips': 200, 'suspicious_source_ips': 0}
+2026-12-03 10:34:52 | INFO     | src.processor | Analysis complete (Multiprocessing): 247305 records, 8273 alerts in 11.311s
+2026-12-03 10:34:52 | INFO     | src.reporter | Performance report generated: D:\cyber_2_project\networklogin\output\performance_report.csv (3 rows)
+2026-12-03 10:36:38 | INFO     | src.reporter | Logging initialised (file: D:\cyber_2_project\networklogin\output\activity.log)
+2026-12-03 10:36:38 | INFO     | src.reporter | Application startup
+2026-12-03 10:37:56 | INFO     | src.reporter | File upload: 0 file(s) selected
+2026-12-03 10:38:51 | INFO     | src.reporter | File upload: 1 file(s) selected
+2026-12-03 10:39:01 | INFO     | src.reporter | Analysis started (mode=Sequential, files=1)
+2026-12-03 10:39:01 | ERROR    | src.processor | Sequential worker failed for 'C:\Users\gidde\Downloads\accumulation-accounts-2008-2025-provisional.csv': Missing required column(s) in 'accumulation-accounts-2008-2025-provisional.csv': timestamp, source_ip, method, url, status_code, username, login_status
+2026-12-03 10:39:01 | INFO     | src.scoring | Login stats computed: {'total_attempts': 0, 'successful_attempts': 0, 'failed_attempts': 0, 'failure_rate_pct': 0.0, 'mean_attempts_per_ip': 0.0, 'std_attempts_per_ip': 0.0, 'unique_source_ips': 0, 'suspicious_source_ips': 0}
+2026-12-03 10:39:01 | INFO     | src.processor | Analysis complete (Sequential): 0 records, 0 alerts in 0.017s
+2026-12-03 10:39:01 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (0 alerts)
+2026-12-03 10:39:01 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (0 records)
+2026-12-03 10:39:01 | INFO     | src.reporter | Analysis (Sequential) finished: 0 alerts, 0 suspicious IPs
+2026-12-03 10:42:13 | INFO     | src.reporter | File upload: 1 file(s) selected
+2026-12-03 10:42:14 | INFO     | src.reporter | Analysis started (mode=Multiprocessing, files=1)
+2026-12-03 10:42:14 | ERROR    | src.processor | Multiprocessing worker failed for 'C:\Users\gidde\Downloads\accumulation-accounts-2008-2025-provisional.csv': Missing required column(s) in 'accumulation-accounts-2008-2025-provisional.csv': timestamp, source_ip, method, url, status_code, username, login_status
+2026-12-03 10:42:15 | INFO     | src.scoring | Login stats computed: {'total_attempts': 0, 'successful_attempts': 0, 'failed_attempts': 0, 'failure_rate_pct': 0.0, 'mean_attempts_per_ip': 0.0, 'std_attempts_per_ip': 0.0, 'unique_source_ips': 0, 'suspicious_source_ips': 0}
+2026-12-03 10:42:15 | INFO     | src.processor | Analysis complete (Multiprocessing): 0 records, 0 alerts in 0.687s
+2026-12-03 10:42:15 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (0 alerts)
+2026-12-03 10:42:15 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (0 records)
+2026-12-03 10:42:15 | INFO     | src.reporter | Analysis (Multiprocessing) finished: 0 alerts, 0 suspicious IPs
+2026-12-03 10:42:22 | INFO     | src.reporter | Analysis started (mode=Threading, files=1)
+2026-12-03 10:42:22 | ERROR    | src.processor | Threaded worker failed for 'C:\Users\gidde\Downloads\accumulation-accounts-2008-2025-provisional.csv': Missing required column(s) in 'accumulation-accounts-2008-2025-provisional.csv': timestamp, source_ip, method, url, status_code, username, login_status
+2026-12-03 10:42:22 | INFO     | src.scoring | Login stats computed: {'total_attempts': 0, 'successful_attempts': 0, 'failed_attempts': 0, 'failure_rate_pct': 0.0, 'mean_attempts_per_ip': 0.0, 'std_attempts_per_ip': 0.0, 'unique_source_ips': 0, 'suspicious_source_ips': 0}
+2026-12-03 10:42:22 | INFO     | src.processor | Analysis complete (Threading): 0 records, 0 alerts in 0.002s
+2026-12-03 10:42:22 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (0 alerts)
+2026-12-03 10:42:22 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (0 records)
+2026-12-03 10:42:22 | INFO     | src.reporter | Analysis (Threading) finished: 0 alerts, 0 suspicious IPs
+2026-12-03 10:45:08 | INFO     | src.reporter | File upload: 0 file(s) selected
+2026-12-03 10:59:44 | INFO     | src.reporter | File upload: 1 file(s) selected
+2026-12-03 10:59:46 | INFO     | src.reporter | Analysis started (mode=Threading, files=1)
+2026-12-03 10:59:46 | INFO     | src.detectors | URLPatternDetector: scanned 78 records, produced 52 alerts
+2026-12-03 10:59:46 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:59:46 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 78 valid, 54 alerts in 0.013s
+2026-12-03 10:59:46 | INFO     | src.scoring | Login stats computed: {'total_attempts': 78, 'successful_attempts': 0, 'failed_attempts': 26, 'failure_rate_pct': 33.33, 'mean_attempts_per_ip': 4.333333333333333, 'std_attempts_per_ip': 4.08248290463863, 'unique_source_ips': 18, 'suspicious_source_ips': 0}
+2026-12-03 10:59:46 | INFO     | src.processor | Analysis complete (Threading): 78 records, 54 alerts in 0.015s
+2026-12-03 10:59:46 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (54 alerts)
+2026-12-03 10:59:46 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (8 records)
+2026-12-03 10:59:46 | INFO     | src.reporter | Analysis (Threading) finished: 54 alerts, 18 suspicious IPs
+2026-12-03 10:59:53 | INFO     | src.reporter | Analysis started (mode=Threading, files=1)
+2026-12-03 10:59:53 | INFO     | src.detectors | URLPatternDetector: scanned 78 records, produced 52 alerts
+2026-12-03 10:59:53 | INFO     | src.detectors | BruteForceDetector: examined 2 IPs, produced 2 alerts
+2026-12-03 10:59:53 | INFO     | src.processor | _process_single_file: 'sample_attack_logs.csv' -> 78 valid, 54 alerts in 0.008s
+2026-12-03 10:59:53 | INFO     | src.scoring | Login stats computed: {'total_attempts': 78, 'successful_attempts': 0, 'failed_attempts': 26, 'failure_rate_pct': 33.33, 'mean_attempts_per_ip': 4.333333333333333, 'std_attempts_per_ip': 4.08248290463863, 'unique_source_ips': 18, 'suspicious_source_ips': 0}
+2026-12-03 10:59:53 | INFO     | src.processor | Analysis complete (Threading): 78 records, 54 alerts in 0.010s
+2026-12-03 10:59:53 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (54 alerts)
+2026-12-03 10:59:53 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (8 records)
+2026-12-03 10:59:53 | INFO     | src.reporter | Analysis (Threading) finished: 54 alerts, 18 suspicious IPs
+2026-12-03 11:08:19 | INFO     | src.reporter | File upload: 1 file(s) selected
+2026-12-03 11:08:22 | INFO     | src.reporter | Analysis started (mode=Sequential, files=1)
+2026-12-03 11:08:22 | INFO     | src.detectors | URLPatternDetector: scanned 1004 records, produced 33 alerts
+2026-12-03 11:08:22 | INFO     | src.detectors | BruteForceDetector: examined 78 IPs, produced 2 alerts
+2026-12-03 11:08:22 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 1004 valid, 35 alerts in 0.065s
+2026-12-03 11:08:22 | INFO     | src.scoring | Login stats computed: {'total_attempts': 1004, 'successful_attempts': 34, 'failed_attempts': 120, 'failure_rate_pct': 11.95, 'mean_attempts_per_ip': 5.122448979591836, 'std_attempts_per_ip': 2.5183623854679404, 'unique_source_ips': 196, 'suspicious_source_ips': 0}
+2026-12-03 11:08:22 | INFO     | src.processor | Analysis complete (Sequential): 1004 records, 35 alerts in 0.066s
+2026-12-03 11:08:22 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (35 alerts)
+2026-12-03 11:08:22 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (19 records)
+2026-12-03 11:08:22 | INFO     | src.reporter | Analysis (Sequential) finished: 35 alerts, 17 suspicious IPs
+2026-12-03 11:09:10 | INFO     | src.reporter | File upload: 0 file(s) selected
+2026-12-03 11:11:25 | INFO     | src.reporter | File upload: 1 file(s) selected
+2026-12-03 11:11:26 | INFO     | src.reporter | Analysis started (mode=Sequential, files=2)
+2026-12-03 11:11:26 | INFO     | src.detectors | URLPatternDetector: scanned 1004 records, produced 33 alerts
+2026-12-03 11:11:26 | INFO     | src.detectors | BruteForceDetector: examined 78 IPs, produced 2 alerts
+2026-12-03 11:11:26 | INFO     | src.processor | _process_single_file: 'network_logs_1k.csv' -> 1004 valid, 35 alerts in 0.050s
+2026-12-03 11:11:26 | INFO     | src.detectors | URLPatternDetector: scanned 500 records, produced 0 alerts
+2026-12-03 11:11:26 | INFO     | src.detectors | BruteForceDetector: examined 54 IPs, produced 0 alerts
+2026-12-03 11:11:26 | INFO     | src.processor | _process_single_file: 'sample_normal_logs.csv' -> 500 valid, 0 alerts in 0.028s
+2026-12-03 11:11:26 | INFO     | src.scoring | Login stats computed: {'total_attempts': 1504, 'successful_attempts': 47, 'failed_attempts': 184, 'failure_rate_pct': 12.23, 'mean_attempts_per_ip': 7.634517766497462, 'std_attempts_per_ip': 3.31867908343386, 'unique_source_ips': 197, 'suspicious_source_ips': 0}
+2026-12-03 11:11:26 | INFO     | src.processor | Analysis complete (Sequential): 1504 records, 35 alerts in 0.078s
+2026-12-03 11:11:26 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (35 alerts)
+2026-12-03 11:11:26 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (19 records)
+2026-12-03 11:11:26 | INFO     | src.reporter | Analysis (Sequential) finished: 35 alerts, 17 suspicious IPs
+2026-12-03 11:13:02 | INFO     | src.reporter | File upload: 0 file(s) selected
+2026-12-03 11:13:11 | INFO     | src.reporter | File upload: 1 file(s) selected
+2026-12-03 11:13:13 | INFO     | src.reporter | Analysis started (mode=Sequential, files=1)
+2026-12-03 11:13:13 | INFO     | src.detectors | URLPatternDetector: scanned 1 records, produced 0 alerts
+2026-12-03 11:13:13 | INFO     | src.detectors | BruteForceDetector: examined 0 IPs, produced 0 alerts
+2026-12-03 11:13:13 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 1 valid, 0 alerts in 0.003s
+2026-12-03 11:13:13 | INFO     | src.scoring | Login stats computed: {'total_attempts': 1, 'successful_attempts': 0, 'failed_attempts': 0, 'failure_rate_pct': 0.0, 'mean_attempts_per_ip': 1.0, 'std_attempts_per_ip': 0.0, 'unique_source_ips': 1, 'suspicious_source_ips': 0}
+2026-12-03 11:13:13 | INFO     | src.processor | Analysis complete (Sequential): 1 records, 0 alerts in 0.003s
+2026-12-03 11:13:13 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (0 alerts)
+2026-12-03 11:13:13 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (14 records)
+2026-12-03 11:13:13 | INFO     | src.reporter | Analysis (Sequential) finished: 0 alerts, 0 suspicious IPs
+2026-12-03 11:13:13 | INFO     | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-03 11:13:13 | INFO     | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-03 11:13:19 | INFO     | src.reporter | Analysis started (mode=Sequential, files=1)
+2026-12-03 11:13:19 | INFO     | src.detectors | URLPatternDetector: scanned 1 records, produced 0 alerts
+2026-12-03 11:13:19 | INFO     | src.detectors | BruteForceDetector: examined 0 IPs, produced 0 alerts
+2026-12-03 11:13:19 | INFO     | src.processor | _process_single_file: 'sample_malformed_logs.csv' -> 1 valid, 0 alerts in 0.001s
+2026-12-03 11:13:19 | INFO     | src.scoring | Login stats computed: {'total_attempts': 1, 'successful_attempts': 0, 'failed_attempts': 0, 'failure_rate_pct': 0.0, 'mean_attempts_per_ip': 1.0, 'std_attempts_per_ip': 0.0, 'unique_source_ips': 1, 'suspicious_source_ips': 0}
+2026-12-03 11:13:19 | INFO     | src.processor | Analysis complete (Sequential): 1 records, 0 alerts in 0.001s
+2026-12-03 11:13:19 | INFO     | src.reporter | Alerts report generated: D:\cyber_2_project\networklogin\output\alerts_report.csv (0 alerts)
+2026-12-03 11:13:19 | INFO     | src.validator | Validation report written: D:\cyber_2_project\networklogin\output\validation_report.csv (14 records)
+2026-12-03 11:13:19 | INFO     | src.reporter | Analysis (Sequential) finished: 0 alerts, 0 suspicious IPs
+2026-12-03 11:13:19 | INFO     | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-03 11:13:19 | INFO     | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-03 11:15:13 | INFO     | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-03 11:15:13 | INFO     | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
